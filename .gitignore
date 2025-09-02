@@ -1,0 +1,21 @@
+# Build outputs
+bin/
+obj/
+
+# IDE
+.vscode/
+**/.vs/
+
+# Launch profiles
+launchSettings.json
+
+# MacOS
+.DS_Store
+
+# Python
+__pycache__/
+
+# Other stuff
+.env
+*.log
+area.txt
